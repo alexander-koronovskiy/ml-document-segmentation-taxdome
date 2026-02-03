@@ -1,0 +1,28 @@
+# venv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# обучение и артефакты
+results/
+data/output/
+data/dataset.csv
+
+# окружение и IDE
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# uv
+.uv/

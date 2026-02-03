@@ -1,0 +1,67 @@
+[
+  {
+    "document_type": "1040f",
+    "start_page": 1,
+    "end_page": 17
+  },
+  {
+    "document_type": "f1040sa",
+    "start_page": 18,
+    "end_page": 18
+  },
+  {
+    "document_type": "f1040sc",
+    "start_page": 19,
+    "end_page": 23
+  },
+  {
+    "document_type": "f1040sa",
+    "start_page": 24,
+    "end_page": 29
+  },
+  {
+    "document_type": "f1040sc",
+    "start_page": 30,
+    "end_page": 30
+  },
+  {
+    "document_type": "f1040sa",
+    "start_page": 31,
+    "end_page": 35
+  },
+  {
+    "document_type": "f1040se",
+    "start_page": 36,
+    "end_page": 36
+  },
+  {
+    "document_type": "f1040sa",
+    "start_page": 37,
+    "end_page": 39
+  },
+  {
+    "document_type": "1040f",
+    "start_page": 40,
+    "end_page": 41
+  },
+  {
+    "document_type": "f1040sa",
+    "start_page": 42,
+    "end_page": 44
+  },
+  {
+    "document_type": "1040f",
+    "start_page": 45,
+    "end_page": 92
+  },
+  {
+    "document_type": "f1040sd",
+    "start_page": 93,
+    "end_page": 93
+  },
+  {
+    "document_type": "1040f",
+    "start_page": 94,
+    "end_page": 96
+  }
+]
